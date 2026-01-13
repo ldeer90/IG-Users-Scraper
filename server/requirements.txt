@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+gspread
+oauth2client
+apify-client
+google-generativeai
+pydantic
+python-multipart

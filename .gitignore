@@ -1,0 +1,23 @@
+# Sensitive Credentials
+service_account.json
+*.json
+!package.json
+!tsconfig.json
+.env
+.env.local
+
+# Build Artifacts
+node_modules/
+dist/
+build/
+*.pyc
+__pycache__/
+.DS_Store
+
+# Python Environment
+venv/
+env/
+.python_packages/
+
+# Project Specific
+server/service_account.json
